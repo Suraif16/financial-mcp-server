@@ -1,0 +1,21 @@
+{
+  "name": "financial-intelligence-mcp-server",
+  "version": "1.0.0",
+  "description": "AI-powered financial intelligence MCP server with Alpha Vantage integration",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["mcp", "financial", "stock", "trading", "alpha-vantage", "ai"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "axios": "^1.6.0"
+  },
+  "bin": {
+    "financial-intelligence-mcp-server": "./server.js"
+  }
+}
